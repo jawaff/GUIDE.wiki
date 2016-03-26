@@ -5,5 +5,9 @@ Linux Pyhook:
 https://github.com/JeffHoogland/pyxhook
 http://jeffhoogland.blogspot.com/2014/10/pyhook-for-linux-with-pyxhook.html
 
+Windows/OSX Pyhook:
+https://github.com/gurgeh/selfspy
+
 Grammar Based Config Parser:
 http://www.antlr.org/
+
