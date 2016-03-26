@@ -14,3 +14,6 @@ https://github.com/gurgeh/selfspy
 Grammar Based Config Parser:
 http://www.antlr.org/
 https://github.com/antlr/antlr4/blob/master/doc/python-target.md
+
+PyObc that works with Python3.5:
+https://bitbucket.org/ronaldoussoren/pyobjc/src
