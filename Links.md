@@ -9,7 +9,7 @@ Windows/OSX Pyhook:
 https://github.com/gurgeh/selfspy
 
 OSX Pyhook:
-https://pypi.python.org/pypi/pyodbc/3.0.10
+https://github.com/gurgeh/selfspy
 
 Grammar Based Config Parser:
 http://www.antlr.org/
