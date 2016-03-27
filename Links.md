@@ -17,3 +17,6 @@ https://github.com/antlr/antlr4/blob/master/doc/python-target.md
 
 PyObc that works with Python3.5:
 https://bitbucket.org/ronaldoussoren/pyobjc/src
+
+Dynamic Python import script outside of module:
+http://stackoverflow.com/questions/67631/how-to-import-a-module-given-the-full-path
