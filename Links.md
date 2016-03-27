@@ -20,3 +20,6 @@ https://bitbucket.org/ronaldoussoren/pyobjc/src
 
 Dynamic Python import script outside of module:
 http://stackoverflow.com/questions/67631/how-to-import-a-module-given-the-full-path
+
+Google Docs Presentation:
+https://docs.google.com/presentation/d/1XRFiXZqABlFBYVN5LZC0ymV5-AigPuoXCk4eZCgfnT0/edit#slide=id.g1278023900_1_15
